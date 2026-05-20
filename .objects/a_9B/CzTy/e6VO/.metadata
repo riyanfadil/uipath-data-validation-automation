@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Automation Training - Build Automation",
+  "Type": "Screen",
+  "Id": "e6VOwmaPlE62928IEOOW-w",
+  "Reference": "OBGcBqjki0Scyxf18-pKAA/e6VOwmaPlE62928IEOOW-w",
+  "ParentRef": "OBGcBqjki0Scyxf18-pKAA/CzTyz4ETbUasFNnXN66qyg",
+  "Created": "2026-03-18T03:24:12.2401284Z",
+  "Updated": "2026-03-18T03:24:12.2401284Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "gost",
+  "Type": "Element",
+  "TaxonomyType": "Dropdown",
+  "Id": "c9dEOBYUfkGbxFn4ZpgCLQ",
+  "Reference": "OBGcBqjki0Scyxf18-pKAA/c9dEOBYUfkGbxFn4ZpgCLQ",
+  "ParentRef": "OBGcBqjki0Scyxf18-pKAA/OCea9zuRHEuFy6oW1Nx4hw",
+  "Created": "2026-03-18T06:28:27.4909655Z",
+  "Updated": "2026-03-18T06:28:27.4909655Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

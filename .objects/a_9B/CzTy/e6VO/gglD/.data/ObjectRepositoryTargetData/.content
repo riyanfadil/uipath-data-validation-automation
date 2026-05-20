@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="tlVA_RS-5EekRpFh9_8JYg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="academy.uipath.com/courses/%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%20%E3%82%AA%E3%83%BC%E3%83%88%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%85%A5%E9%96%80%202025%E5%B9%B4%E7%89%88" DesignTimeRectangle="11, 303, 1777, 750" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;ap-theme-provider&amp;gt;div&amp;gt;div&amp;gt;div' parentid='scrollWrapper' tag='DIV' /&gt;" Guid="f0a3e33b-b4b0-4ac7-b581-fa480210e6ae" ScopeSelectorArgument="&lt;html app='chrome.exe' title='エージェンティック オートメーションの入門 2025年版 Course | UiPath Academy' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="250b471925fef0d8b503d932d1169849.png" xmlns="">0K6IpNLzXokOKXM2GZ5PFTw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "svg",
+  "Type": "Element",
+  "TaxonomyType": "Icon",
+  "Id": "z1lBz3__P06djb_hrQxnSQ",
+  "Reference": "OBGcBqjki0Scyxf18-pKAA/z1lBz3__P06djb_hrQxnSQ",
+  "ParentRef": "OBGcBqjki0Scyxf18-pKAA/e6VOwmaPlE62928IEOOW-w",
+  "Created": "2026-03-18T03:26:57.9731124Z",
+  "Updated": "2026-03-18T03:26:57.9731124Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

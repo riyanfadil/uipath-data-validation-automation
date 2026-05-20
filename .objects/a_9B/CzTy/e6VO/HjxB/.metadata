@@ -1,0 +1,13 @@
+﻿{
+  "Name": "1 lesson • 1hエージェンティック …",
+  "Type": "Element",
+  "Id": "HjxBxs-QgUKO1IVZJnEjTQ",
+  "Reference": "OBGcBqjki0Scyxf18-pKAA/HjxBxs-QgUKO1IVZJnEjTQ",
+  "ParentRef": "OBGcBqjki0Scyxf18-pKAA/e6VOwmaPlE62928IEOOW-w",
+  "Created": "2026-03-18T04:46:44.1270265Z",
+  "Updated": "2026-03-18T04:46:44.1270265Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

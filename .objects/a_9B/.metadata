@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome Automation Training - Build Automation Skills with Free Courses  UiPath Academy",
+  "Type": "App",
+  "Id": "a_9B69kebkuwvGnhscZPeg",
+  "Reference": "OBGcBqjki0Scyxf18-pKAA/a_9B69kebkuwvGnhscZPeg",
+  "Created": "2026-03-18T03:24:11.7691767Z",
+  "Updated": "2026-03-18T03:24:11.7691767Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

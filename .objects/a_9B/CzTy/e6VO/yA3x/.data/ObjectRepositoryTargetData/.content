@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="82GPDSPxrECSyyeB62Wy6g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="academy.uipath.com" CVScreenId="d03c1911-abda-4058-a2fa-060ea9bcd9d0" CvTextArea="44, 329, 91, 21" CvTextArgument="Courses" CvType="Text" DesignTimeRectangle="11, 304, 1920, 72" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Courses' tag='A' /&gt;" Guid="31b21a46-583e-4512-bf3d-3b2f8f13bf53" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Automation Training - Build Automation Skills with Free Courses | UiPath Academy' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="d03c1911-abda-4058-a2fa-060ea9bcd9d0" CvTextArea="44, 329, 91, 21" CvTextArgument="Courses" CvType="Text" DesignTimeRectangle="44, 330, 91, 19" ElementType="Text" Guid="2d9cc701-128c-47ed-afd0-ffe71f9e794c" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="15fe848b8b49f0affb8be11f4a402a4a.png" xmlns="">0KqoZGWKLc0e4uhXO8DDgXg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

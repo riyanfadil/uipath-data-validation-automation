@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="pk_jTKD4nE-bMmGZ_Z8CCQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="academy.uipath.com" CVScreenId="56b092d2-4edf-4d86-abde-6f06c11eca14" CvElementArea="55, 244, 42, 35" CvType="Icon" DesignTimeRectangle="59, 243, 36, 36" ElementType="Icon" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='navbar' tag='svg' /&gt;" Guid="994b1e0c-102d-49d4-80bc-dfc5d2707868" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAACJSURBVFhH7dNBCoAwDETRntETuPVm7tx4lIJ4mkpcBgKlQ8sE5kM2QskD29LIK/4DWwKiCYgmIJqAaAKihcDzutu2H0vGdkUJ2DNDQJYERMsLrM/7X94VY7uiQqAd9K9t1tiuqLxA+l/MkoBoeYF2ef1rmzW2K0rAnhkCsiQgmoBoAqIJiEYP/AB0bx6OBk43AwAAAABJRU5ErkJggg==" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Automation Training - Build Automation Skills with Free Courses | UiPath Academy' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="56b092d2-4edf-4d86-abde-6f06c11eca14" CvTextArea="152, 242, 246, 40" CvTextArgument="UiPath Academy" CvType="Text" DesignTimeRectangle="156, 243, 240, 36" ElementType="Icon" FullSelectorArgument="&lt;webctrl tag='IMG' /&gt;" Guid="731a2331-6871-4274-b2c7-fc73dff97062" SearchSteps="Selector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="21b41e0bd8dd76ea33de8cbc20e64dfc.png" xmlns="">04lM-VSe0_0a91wcV_qQpRA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

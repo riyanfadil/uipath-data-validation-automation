@@ -1,0 +1,6 @@
+{
+  "Name": "Exercises Uipath IOH",
+  "ProjectType": "Tests",
+  "Description": "Exercises Uipath IOH",
+  "MainFile": "Main.xaml"
+}

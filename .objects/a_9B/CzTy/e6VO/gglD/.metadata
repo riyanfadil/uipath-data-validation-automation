@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Coursesエージェンティック オートメーシ…",
+  "Type": "Element",
+  "Id": "gglDUl1hLEa2yfc0LMaVfg",
+  "Reference": "OBGcBqjki0Scyxf18-pKAA/gglDUl1hLEa2yfc0LMaVfg",
+  "ParentRef": "OBGcBqjki0Scyxf18-pKAA/e6VOwmaPlE62928IEOOW-w",
+  "Created": "2026-03-18T04:53:36.2455905Z",
+  "Updated": "2026-03-18T04:53:36.2455905Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

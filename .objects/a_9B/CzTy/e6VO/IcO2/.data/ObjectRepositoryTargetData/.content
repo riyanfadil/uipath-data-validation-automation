@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="h08ZCk9ZL0iGXo8WwLqziw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="academy.uipath.com/courses" CVScreenId="1a9a1850-863b-4e0d-ad2e-568573016f28" CvTextArea="926, 987, 118, 21" CvTextArgument="Search for..." CvType="Text" DesignTimeRectangle="928, 969, 378, 60" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='INPUT' /&gt;" Guid="acafdb3c-b2e5-4618-8f02-be8a4fbac575" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Automation and RPA Training Courses | UiPath Academy' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="1a9a1850-863b-4e0d-ad2e-568573016f28" CvTextArea="926, 987, 118, 21" CvTextArgument="Search for..." CvType="Text" DesignTimeRectangle="875, 969, 484, 60" ElementType="InputBox" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' parentid='scrollWrapper' tag='DIV' /&gt;" Guid="c98e779b-4f30-44a5-801d-36f5cf2f55cb" SearchSteps="Selector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="9a49d146a3eb94c108096f63b0834181.png" xmlns="">0n3B1gCoGx0eTAUlegqfX9A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

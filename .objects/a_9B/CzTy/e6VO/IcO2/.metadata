@@ -1,0 +1,14 @@
+﻿{
+  "Name": "INPUT r2v",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "IcO2vQ8tO0mJX2ZlsBM_fA",
+  "Reference": "OBGcBqjki0Scyxf18-pKAA/IcO2vQ8tO0mJX2ZlsBM_fA",
+  "ParentRef": "OBGcBqjki0Scyxf18-pKAA/e6VOwmaPlE62928IEOOW-w",
+  "Created": "2026-03-18T03:33:01.0583513Z",
+  "Updated": "2026-03-18T03:33:01.0583513Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
